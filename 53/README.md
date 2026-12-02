@@ -24,3 +24,5 @@ SELECT * FROM items;
 SELECT name, price FROM items WHERE price >= 150;
 ```
 `items`テーブルから`name`と`price`の列だけを選び、さらに`price`が 150 以上のものだけを絞り込んで表示する。
+
+
