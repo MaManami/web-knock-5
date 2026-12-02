@@ -41,5 +41,5 @@ db.close();
 ---
 
 ### スクリーンショット
-<img src="kekka56.png" width="700" alt="スクショ">
+<img src="kekka56.png" width="700" alt="スクショ">\
 `items` という名前のテーブルが1つ見つかったことを表している
