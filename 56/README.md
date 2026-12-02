@@ -4,21 +4,32 @@ Node.jsのSQLiteライブラリ（node:sqlite または better-sqlite3）を用�
 ---
 
 #### ソースコード（index.js)
+
+DatabaseSync を読み込む
 ```
 const { DatabaseSync } = require("node:sqlite");
+```
 
-// sample.db に接続する
+sample.db に接続する
+```
 const db = new DatabaseSync("./sample.db");
+```
 
-// テーブル一覧を取得する
+SQLite がテーブル情報を管理する内部テーブル`sqlite_master`から、種別が 'table' の名前（name）を取り出す。\
+`AND name NOT LIKE 'sqlite_%' `を使って、SQLite 内部の自動管理テーブル（`sqlite_sequence` など）を除外し、自分が作ったテーブルを見やすくした。
+```
 const rows = db
   .prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'")
   .all();
+``
 
-// 取得したテーブル一覧を表示する
+取得したテーブル一覧を表示する
+```
 console.log("テーブル一覧:", rows);
+```
 
-// データベース接続を閉じる
+データベース接続を閉じる
+```
 db.close();
 ```
 
