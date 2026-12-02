@@ -11,7 +11,7 @@ DatabaseSync を読み込む
 const { DatabaseSync } = require("node:sqlite");
 ```
 
-sample.db に接続する
+sample.db（課題53で使ったもの）に接続する
 
 ```
 const db = new DatabaseSync("./sample.db");
