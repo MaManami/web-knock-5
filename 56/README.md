@@ -24,7 +24,7 @@ SQLite がテーブル情報を管理する内部テーブル`sqlite_master`か�
 const rows = db
   .prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'")
   .all();
-``
+```
 
 取得したテーブル一覧を表示する
 
