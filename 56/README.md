@@ -18,7 +18,7 @@ const db = new DatabaseSync("./sample.db");
 ```
 
 SQLite がテーブル情報を管理する内部テーブル`sqlite_master`から、種別が 'table' の名前（name）を取り出す。\
-`AND name NOT LIKE 'sqlite_%' `を使って、SQLite 内部の自動管理テーブル（`sqlite_sequence` など）を除外し、自分が作ったテーブルを見やすくした。
+`AND name NOT LIKE 'sqlite_%' `を使ってSQLite 内部の自動管理テーブル（`sqlite_sequence` など）を除外し、自分が作ったテーブルを見やすくした。
 
 ```
 const rows = db
