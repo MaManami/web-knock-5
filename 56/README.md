@@ -38,6 +38,8 @@ console.log("テーブル一覧:", rows);
 db.close();
 ```
 
+---
+
 ### スクリーンショット
 <img src="kekka56.png" width="700" alt="スクショ">
 「`items`という名前のテーブルが1つ見つかりました」ということを表している
