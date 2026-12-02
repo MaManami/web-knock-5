@@ -3,7 +3,7 @@ Node.jsのSQLiteライブラリ（node:sqlite または better-sqlite3）を用�
 
 ---
 
-#### ソースコード（index.js)
+### ソースコード（index.js)
 
 DatabaseSync を読み込む
 
